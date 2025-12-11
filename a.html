@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الموقع الإلكتروني</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        .login-container, .main-container {
+            width: 100%;
+            max-width: 400px;
+            margin: 80px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #aaa;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #0077cc;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover { background-color: #005fa3; }
+        .section-list {
+            list-style: none;
+            padding: 0;
+        }
+        .section-list li {
+            background: #fff;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 0 6px rgba(0,0,0,0.1);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<!-- صفحة الدخول -->
+<div class="login-container" id="loginPage">
+    <h2>تسجيل الدخول</h2>
+    <input type="text" id="username" placeholder="اسم المستخدم" />
+    <input type="password" id="password" placeholder="كلمة المرور" />
+    <button onclick="login()">دخول</button>
+</div>
+
+<!-- الصفحة الرئيسية -->
+<div class="main-container" id="mainPage" style="display:none; max-width:600px;">
+    <h2>الصفحة الرئيسية</h2>
+    <ul class="section-list">
+        <li>الإدارة المالية</li>
+        <li>إدارة المعاشات</li>
+        <li>قسم السجلات</li>
+        <li>قسم التسكين</li>
+        <li>قسم الأرشفة</li>
+        <li>إدارة الفروع</li>
+        <li>إدارة الاستثمار</li>
+        <li>إدارات أخرى</li>
+    </ul>
+</div>
+
+<script>
+function login() {
+    document.getElementById('loginPage').style.display = 'none';
+    document.getElementById('mainPage').style.display = 'block';
+}
+</script>
+
+</body>
+</html>
